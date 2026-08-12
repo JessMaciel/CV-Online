@@ -1,0 +1,362 @@
+:root {
+  --roxo: #56336f;
+  --roxo-escuro: #422456;
+  --texto: #181818;
+  --texto-sec: #555;
+  --border: #d5d5d5;
+  --white: #ffffff;
+}
+
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #eee;
+  color: var(--texto);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+p {
+  line-height: 1.5;
+}
+
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar {
+  background: var(--roxo);
+  color: var(--white);
+}
+
+.profile-image {
+  width: 190px;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.sidebar-section {
+  padding: 1.8rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.sidebar-section:last-child {
+  border-bottom: 0;
+}
+
+.sidebar h2 {
+  font-family: Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.sidebar h3 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin: 1rem 0 0.2rem;
+}
+
+.sidebar li,
+.sidebar p {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.sidebar span {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+
+/* CONTACT */
+
+.contact-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  margin-bottom: 0.8rem;
+  overflow-wrap: anywhere;
+}
+
+.contact-list i {
+  flex-shrink: 0;
+  font-size: 1.1rem;
+}
+
+.contact-list a {
+  transition: opacity 0.2s ease;
+}
+
+.contact-list a:hover {
+  opacity: 0.7;
+}
+
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+.main-content {
+  background: var(--white);
+}
+
+.cv-header {
+  padding-bottom: 2rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.cv-header h1 {
+  margin: 0;
+  font-size: clamp(2.3rem, 5vw, 3.5rem);
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: -2px;
+}
+
+.job-title {
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin-bottom: 1.5rem;
+}
+
+.profile-description {
+  max-width: 850px;
+  color: var(--texto-sec);
+}
+
+
+/* =========================
+   SECTIONS
+========================= */
+
+.content-section {
+  margin-bottom: 3rem;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+
+  font-family: Georgia, serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+
+  margin-bottom: 1.8rem;
+}
+
+.section-title i {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 32px;
+  height: 32px;
+
+  border-radius: 50%;
+
+  background: var(--roxo);
+  color: white;
+
+  font-size: 1rem;
+}
+
+
+/* =========================
+   EXPERIENCE
+========================= */
+
+.experience {
+  margin-bottom: 2rem;
+}
+
+.experience h3,
+.education h3 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: 0;
+}
+
+.experience h4 {
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.experience p {
+  color: var(--texto-sec);
+  margin-bottom: 0;
+}
+
+.date {
+  white-space: nowrap;
+  font-size: 0.9rem;
+}
+
+
+/* =========================
+   EDUCATION
+========================= */
+
+.education {
+  margin-bottom: 1.2rem;
+}
+
+.education p {
+  margin: 0;
+  color: var(--texto-sec);
+  font-size: 0.9rem;
+}
+
+
+/* =========================
+   PORTFOLIO
+========================= */
+
+.portfolio-section p {
+  max-width: 650px;
+  color: var(--texto-sec);
+}
+
+.portfolio-btn {
+  border: 2px solid var(--roxo);
+  border-radius: 50px;
+
+  color: var(--roxo);
+
+  padding: 0.6rem 1.3rem;
+
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.portfolio-btn:hover {
+  background: var(--roxo);
+  color: white;
+  transform: translateY(-2px);
+}
+
+.qr-code {
+  width: 110px;
+  height: 110px;
+  object-fit: contain;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 991.98px) {
+
+  .sidebar {
+    text-align: center;
+  }
+
+  .profile-image {
+    width: 160px;
+  }
+
+  .sidebar-section {
+    max-width: 600px;
+    margin-inline: auto;
+  }
+
+  .contact-list {
+    display: inline-block;
+    text-align: left;
+  }
+
+  .main-content {
+    padding: 2.5rem !important;
+  }
+}
+
+
+@media (max-width: 767.98px) {
+
+  .main-content {
+    padding: 2rem 1.5rem !important;
+  }
+
+  .cv-header h1 {
+    font-size: 2.4rem;
+  }
+
+  .job-title {
+    font-size: 0.95rem;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+  }
+
+  .experience,
+  .education {
+    padding-bottom: 1.2rem;
+    border-bottom: 1px solid #eee;
+  }
+
+  .date {
+    display: block;
+    margin-top: 0.35rem;
+    color: var(--roxo);
+    font-weight: 600;
+  }
+
+  .portfolio-section {
+    text-align: center;
+  }
+
+  .portfolio-section p {
+    margin-inline: auto;
+  }
+
+  .qr-code {
+    width: 130px;
+    height: 130px;
+  }
+}
+
+
+@media (max-width: 575.98px) {
+
+  .sidebar {
+    padding: 2rem 1.5rem !important;
+  }
+
+  .profile-image {
+    width: 140px;
+  }
+
+  .cv-header h1 {
+    font-size: 2rem;
+  }
+
+  .section-title {
+    align-items: flex-start;
+    font-size: 1.35rem;
+  }
+
+  .experience h3,
+  .education h3 {
+    font-size: 1rem;
+  }
+
+  .portfolio-btn {
+    width: 100%;
+  }
+}
