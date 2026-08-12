@@ -6,7 +6,7 @@ O projeto apresenta minha experiência profissional, formação acadêmica, habi
 
 ## 🌐 Demo
 
-🔗 **[Visualizar CV Online](#)**
+🔗 **[Visualizar CV Online](https://cv-online-ten-sandy.vercel.app/)**
 
 ## 🛠️ Tecnologias
 
